@@ -1,10 +1,11 @@
 {
  "version": "1.0.2",
  "versionCode": 10002,
- "sha256": "b7e9c503d75515737eb909055449f0321f7b88e0f6621928bee5957d0759b594",
- "size": 169252,
+ "sha256": "544ab4a23e2285992ae56667a3d60277cc995260abfc42a680c0fda82211aad5",
+ "size": 173348,
  "notes": [
   "בדיקת עדכונים מתוך ההגדרות, והתקנה ישירה מהאפליקציה",
+  "גיבוי שבועי אוטומטי לתיקיית ההורדות",
   "מסך אודות מפורט: רישיון, זכויות יוצרים, פרטיות והגבלת אחריות"
  ],
  "apk": "https://github.com/necom2011/home-budget-releases/releases/download/v1.0.2/HomeBudget.apk"
