@@ -1,12 +1,11 @@
 {
- "version": "1.1.0",
- "versionCode": 10100,
- "sha256": "cc650a36ab10e8a631ba26ff5011487746e963700b1f53de95d145096eae2c51",
- "size": 210272,
+ "version": "1.1.1",
+ "versionCode": 10101,
+ "sha256": "b0eefe08251009f496645560e6aac9aef22defdee12e0979db545b4950d8f056",
+ "size": 214368,
  "notes": [
-  "שלוש שפות: עברית, English, Русский – בהגדרות",
-  "גיבוי שבועי גם לתיקייה בגוגל דרייב",
-  "מסך אודות בניסוח לכולם"
+  "הסרת אחריות באודות: המפתח אינו נושא באחריות לאפליקציה או לנתונים",
+  "לשונית חדשה: משימות לבית"
  ],
- "apk": "https://github.com/necom2011/home-budget-releases/releases/download/v1.1.0/HomeBudget.apk"
+ "apk": "https://github.com/necom2011/home-budget-releases/releases/download/v1.1.1/HomeBudget.apk"
 }
